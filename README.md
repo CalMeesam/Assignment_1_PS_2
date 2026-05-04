@@ -11,7 +11,7 @@ JSON notifications via REST endpoints or a real-time Server-Sent Events (SSE) st
 |---|---|
 | Language | Python 3.11+ |
 | Framework | FastAPI |
-| Database | PostgreSQL |
+| Database | SQLLite |
 | ORM | SQLAlchemy (async) |
 | Migration | Alembic |
 | Real-time | Server-Sent Events (SSE) |
@@ -149,17 +149,4 @@ curl http://localhost:8000/deviceConfigNotification/notifications
   "message": "Configuration change detected on device 10.0.0.5 at 2024-06-01T10:23:45+00:00",
   "config_changed": true
 }
-```
-
----
-
-## Push to GitHub
-
-```bash
-git init
-git add .
-git commit -m "Initial commit: Device Config Notification API"
-git remote add origin https://github.com/<your-username>/deviceConfigNotification.git
-git branch -M main
-git push -u origin main
 ```
